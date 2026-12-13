@@ -1,0 +1,20 @@
+Wine Ontology loaded successfully!
+Total RDF Triples: 1839
+Total Ontology Classes: 101
+
+Sample Wine Ontology Classes:
+Wine
+Vintage
+WineGrape
+WhiteWine
+WhiteTableWine
+TableWine
+WhiteNonSweetWine
+N4054edb909f44ac093cd4361f6b30413
+WhiteLoire
+Loire
+Ne879c0ae6dda4cd7858c6f0333f4caf0
+WhiteBurgundy
+Burgundy
+WhiteBordeaux
+Bordeaux

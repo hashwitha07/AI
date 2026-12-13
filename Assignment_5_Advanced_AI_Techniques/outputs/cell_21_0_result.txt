@@ -1,0 +1,21 @@
+Initial Board:
+X | O | X
+---------
+O | X |  
+---------
+  | O |  
+
+Best Move: 8
+Estimated Reward: 1.0
+Tree Nodes Created: 8
+Total Simulations: 1000
+Execution Time: 0.035706 seconds
+
+Board After AI Move:
+X | O | X
+---------
+O | X |  
+---------
+  | O | X
+
+AI Wins: True

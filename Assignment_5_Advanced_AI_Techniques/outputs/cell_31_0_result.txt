@@ -1,0 +1,23 @@
+  Destination                    Activities  \
+0         Goa  Beach, Adventure, Relaxation   
+1   Hyderabad    History, Culture, Shopping   
+2      Jaipur    History, Culture, Shopping   
+3      Manali  Nature, Adventure, Mountains   
+4      Nashik   Nature, Culture, Relaxation   
+5      Mysuru      History, Culture, Nature   
+
+                                     Tourist Places  \
+0                  Baga Beach, Fort Aguada, Old Goa   
+1       Charminar, Golconda Fort, Salar Jung Museum   
+2               Amber Fort, Hawa Mahal, City Palace   
+3         Solang Valley, Hadimba Temple, Old Manali   
+4   Sula Vineyards, Pandavleni Caves, Trimbakeshwar   
+5  Mysore Palace, Chamundi Hills, Brindavan Gardens   
+
+                           Food  Daily Cost (INR)  Wine Experience  
+0           Seafood, Vegetarian              3600            False  
+1           Biryani, Vegetarian              2700            False  
+2  Vegetarian, Traditional Food              2900            False  
+3  Vegetarian, Traditional Food              3700            False  
+4  Vegetarian, Traditional Food              3100             True  
+5  Vegetarian, Traditional Food              2350            False  

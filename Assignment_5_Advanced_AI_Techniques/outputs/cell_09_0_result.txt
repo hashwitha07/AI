@@ -1,0 +1,7 @@
+            Algorithm  Best Move  Utility Score  Nodes Explored  \
+0             Minimax          0              0          549945   
+1  Alpha-Beta Pruning          0              0           18296   
+
+   Execution Time  
+0       10.579837  
+1        0.200617  

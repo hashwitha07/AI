@@ -1,0 +1,2 @@
+Node Reduction: 96.67 %
+Same Optimal Score: True

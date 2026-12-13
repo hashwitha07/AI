@@ -1,0 +1,17 @@
+         Test Case             Algorithm  Selected Move Result
+0    Immediate Win               Minimax            5.0   FAIL
+1    Immediate Win    Alpha-Beta Pruning            5.0   FAIL
+2    Immediate Win  Heuristic Alpha-Beta            5.0   FAIL
+3    Immediate Win                  MCTS            8.0   PASS
+4   Block Opponent               Minimax            2.0   PASS
+5   Block Opponent    Alpha-Beta Pruning            2.0   PASS
+6   Block Opponent  Heuristic Alpha-Beta            2.0   PASS
+7   Block Opponent                  MCTS            2.0   PASS
+8      Empty Board               Minimax            0.0   PASS
+9      Empty Board    Alpha-Beta Pruning            0.0   PASS
+10     Empty Board  Heuristic Alpha-Beta            4.0   PASS
+11     Empty Board                  MCTS            4.0   PASS
+12  Completed Draw               Minimax            NaN   PASS
+13  Completed Draw    Alpha-Beta Pruning            NaN   PASS
+14  Completed Draw  Heuristic Alpha-Beta            NaN   PASS
+15  Completed Draw                  MCTS            NaN   PASS

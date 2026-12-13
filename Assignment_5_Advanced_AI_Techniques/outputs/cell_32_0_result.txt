@@ -1,0 +1,15 @@
+          Wikidata ID                                        Description  \
+Goa         Q28018111  provides high-quality gene ontology annotation...   
+Hyderabad       Q1361                        capital of Telangana, India   
+Jaipur         Q66485                        capital of Rajasthan, India   
+Manali         Q83443                    town of Himachal Pradesh, India   
+Nashik       Q1797269                     district of Maharashtra, India   
+Mysuru         Q10086                           city in Karnataka, India   
+
+                                             Source  
+Goa        http://www.wikidata.org/entity/Q28018111  
+Hyderabad      http://www.wikidata.org/entity/Q1361  
+Jaipur        http://www.wikidata.org/entity/Q66485  
+Manali        http://www.wikidata.org/entity/Q83443  
+Nashik      http://www.wikidata.org/entity/Q1797269  
+Mysuru        http://www.wikidata.org/entity/Q10086  

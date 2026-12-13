@@ -1,0 +1,31 @@
+PERSONALIZED TRAVEL PLAN
+=============================================
+Destination: Mysuru
+Duration: 3 days
+Description: city in Karnataka, India
+Recommended Food: Vegetarian
+
+DAY-WISE ITINERARY
+
+Day 1
+Tourist Place: Mysore Palace
+Activity: History
+Food: Vegetarian
+
+Day 2
+Tourist Place: Chamundi Hills
+Activity: Culture
+Food: Vegetarian
+
+Day 3
+Tourist Place: Brindavan Gardens
+Activity: Nature
+Food: Vegetarian
+
+ESTIMATED EXPENSES
+Accommodation : Rs. 3900
+Food : Rs. 1200
+Local Transport : Rs. 1050
+Activities : Rs. 900
+
+Total Estimated Cost: Rs. 7050

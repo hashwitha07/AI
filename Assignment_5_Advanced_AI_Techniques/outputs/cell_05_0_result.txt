@@ -1,0 +1,20 @@
+Initial Board:
+X | O | X
+---------
+O | X |  
+---------
+  | O |  
+
+Best Move: 5
+Minimax Score: 1
+Nodes Explored: 7
+Execution Time: 0.000362 seconds
+
+Board After AI Move:
+X | O | X
+---------
+O | X | X
+---------
+  | O |  
+
+AI Wins: False

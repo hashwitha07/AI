@@ -1,0 +1,5 @@
+Wine and Food Recommendations:
+Seafood : WhiteWine
+Vegetarian : WhiteWine
+Biryani : RoseWine
+Traditional Food : RedWine

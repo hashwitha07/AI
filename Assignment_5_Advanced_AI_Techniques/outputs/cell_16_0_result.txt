@@ -1,0 +1,13 @@
+   Search Depth  Best Move  Heuristic Score  Nodes Explored  Pruning Cutoffs  \
+0             1          4                4               9                0   
+1             2          4                1              35                7   
+2             3          4               12             166               25   
+3             4          4                0             634              127   
+4             5          4               12            2804              539   
+
+   Execution Time  
+0        0.000432  
+1        0.000958  
+2        0.005464  
+3        0.017360  
+4        0.054647  

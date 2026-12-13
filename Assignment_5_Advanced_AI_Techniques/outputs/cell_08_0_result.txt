@@ -1,0 +1,21 @@
+Initial Board:
+X | O | X
+---------
+O | X |  
+---------
+  | O |  
+
+Best Move: 5
+Alpha-Beta Score: 1
+Nodes Explored: 7
+Pruning Cutoffs: 1
+Execution Time: 0.000383 seconds
+
+Board After AI Move:
+X | O | X
+---------
+O | X | X
+---------
+  | O |  
+
+AI Wins: False

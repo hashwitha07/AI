@@ -1,0 +1,7 @@
+  Destination  Preference Score  Daily Cost  Total Cost  Remaining Budget
+0      Mysuru                 8        2350        7050              7950
+1   Hyderabad                 8        2700        8100              6900
+2      Jaipur                 8        2900        8700              6300
+3      Nashik                 5        3100        9300              5700
+4         Goa                 2        3600       10800              4200
+5      Manali                 2        3700       11100              3900

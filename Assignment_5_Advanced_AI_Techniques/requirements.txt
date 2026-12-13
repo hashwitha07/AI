@@ -1,0 +1,7 @@
+numpy
+pandas
+matplotlib
+requests
+rdflib>=7
+networkx
+pgmpy>=1.0

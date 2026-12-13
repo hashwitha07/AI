@@ -1,0 +1,6 @@
+                            Test Case Result
+0  History and Culture Recommendation   PASS
+1                 Insufficient Budget   PASS
+2    Beach and Seafood Recommendation   PASS
+3      Wine Experience Recommendation   PASS
+4                   Budget Constraint   PASS
