@@ -1,0 +1,11 @@
+Test Case,Result
+All 33 districts available,PASS
+Graph is connected,PASS
+All districts assigned colors,PASS
+Only valid colors assigned,PASS
+No adjacent districts have same color,PASS
+AC-3 initial consistency,PASS
+AC-3 detects conflicting assignments,PASS
+AC-3 removes Red from Hyderabad neighbours,PASS
+Maximum four colors used,PASS
+All districts included in colored map,PASS

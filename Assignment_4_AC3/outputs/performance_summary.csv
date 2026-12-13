@@ -1,0 +1,11 @@
+Parameter,Result
+Total Districts,33
+Total Adjacency Constraints,77
+Available Colors,4
+Colors Used,4
+Color Conflicts,0
+Search Algorithm,Backtracking
+Heuristic,Minimum Remaining Values
+Constraint Propagation,AC-3
+Execution Time (seconds),0.017317
+Test Cases Passed,10/10
