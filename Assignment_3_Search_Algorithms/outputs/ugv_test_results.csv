@@ -1,0 +1,9 @@
+Test Case,Result
+Static path exists,PASS
+Static obstacle avoidance,PASS
+Optimal static path cost,PASS
+Dynamic obstacle avoidance,PASS
+Dynamic path replanning,PASS
+Goal reached,PASS
+Unreachable goal,PASS
+Start and goal are same,PASS

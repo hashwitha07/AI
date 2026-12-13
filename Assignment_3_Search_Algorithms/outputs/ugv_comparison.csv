@@ -1,0 +1,8 @@
+Parameter,Static Environment,Dynamic Environment
+Grid Size,70 x 70,70 x 70
+Search Algorithm,A*,A*
+Heuristic,Manhattan Distance,Manhattan Distance
+Dynamic Obstacles,0,2
+Path Cost,130,130
+Replanning Operations,0,2
+Goal Reached,True,True

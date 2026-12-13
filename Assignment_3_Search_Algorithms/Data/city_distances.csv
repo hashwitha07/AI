@@ -1,0 +1,17 @@
+Source,Destination,Distance_km
+Hyderabad,Bangalore,570
+Hyderabad,Mumbai,710
+Hyderabad,Vijayawada,275
+Hyderabad,Nagpur,500
+Bangalore,Chennai,350
+Bangalore,Mumbai,980
+Chennai,Vijayawada,450
+Mumbai,Pune,150
+Pune,Hyderabad,560
+Mumbai,Ahmedabad,530
+Ahmedabad,Delhi,950
+Nagpur,Delhi,1050
+Nagpur,Kolkata,1120
+Vijayawada,Visakhapatnam,350
+Visakhapatnam,Kolkata,880
+Delhi,Kolkata,1500
