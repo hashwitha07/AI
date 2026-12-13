@@ -1,0 +1,375 @@
+Person ID,Sleep Duration,Quality of Sleep,Stress Level,Physical Activity Level,Sleep Disorder,Sleep Score,Sleep Category,Wellbeing Interpretation
+1,6.1,6,6,42,None,69.64,Good,Moderate wellbeing
+2,6.2,6,8,60,None,70.57,Good,High stress - needs attention
+3,6.2,6,8,60,None,70.57,Good,High stress - needs attention
+4,5.9,4,8,30,Sleep Apnea,46.79,Poor,Poor sleep and high stress
+5,5.9,4,8,30,Sleep Apnea,46.79,Poor,Poor sleep and high stress
+6,5.9,4,8,30,Insomnia,46.79,Poor,Poor sleep and high stress
+7,6.3,6,7,40,Insomnia,58.0,Average,High stress - needs attention
+8,7.8,7,6,75,None,80.5,Excellent,Moderate wellbeing
+9,7.8,7,6,75,None,80.5,Excellent,Moderate wellbeing
+10,7.8,7,6,75,None,80.5,Excellent,Moderate wellbeing
+11,6.1,6,8,30,None,62.64,Average,High stress - needs attention
+12,7.8,7,6,75,None,80.5,Excellent,Moderate wellbeing
+13,6.1,6,8,30,None,62.64,Average,High stress - needs attention
+14,6.0,6,8,30,None,62.21,Average,High stress - needs attention
+15,6.0,6,8,30,None,62.21,Average,High stress - needs attention
+16,6.0,6,8,30,None,62.21,Average,High stress - needs attention
+17,6.5,5,7,40,Sleep Apnea,56.36,Average,High stress - needs attention
+18,6.0,6,8,30,Sleep Apnea,52.21,Average,High stress - needs attention
+19,6.5,5,7,40,Insomnia,56.36,Average,High stress - needs attention
+20,7.6,7,6,75,None,80.5,Excellent,Moderate wellbeing
+21,7.7,7,6,75,None,80.5,Excellent,Moderate wellbeing
+22,7.7,7,6,75,None,80.5,Excellent,Moderate wellbeing
+23,7.7,7,6,75,None,80.5,Excellent,Moderate wellbeing
+24,7.7,7,6,75,None,80.5,Excellent,Moderate wellbeing
+25,7.8,7,6,75,None,80.5,Excellent,Moderate wellbeing
+26,7.9,7,6,75,None,80.5,Excellent,Moderate wellbeing
+27,7.8,7,6,75,None,80.5,Excellent,Moderate wellbeing
+28,7.9,7,6,75,None,80.5,Excellent,Moderate wellbeing
+29,7.9,7,6,75,None,80.5,Excellent,Moderate wellbeing
+30,7.9,7,6,75,None,80.5,Excellent,Moderate wellbeing
+31,6.4,5,7,35,Sleep Apnea,54.68,Average,High stress - needs attention
+32,6.4,5,7,35,Insomnia,54.68,Average,High stress - needs attention
+33,7.9,8,4,75,None,87.0,Excellent,Good wellbeing
+34,6.1,6,8,30,None,62.64,Average,High stress - needs attention
+35,7.7,7,6,75,None,80.5,Excellent,Moderate wellbeing
+36,6.1,6,8,30,None,62.64,Average,High stress - needs attention
+37,6.1,6,8,30,None,62.64,Average,High stress - needs attention
+38,7.6,7,6,75,None,80.5,Excellent,Moderate wellbeing
+39,7.6,7,6,75,None,80.5,Excellent,Moderate wellbeing
+40,7.6,7,6,75,None,80.5,Excellent,Moderate wellbeing
+41,7.7,7,6,75,None,80.5,Excellent,Moderate wellbeing
+42,7.7,7,6,75,None,80.5,Excellent,Moderate wellbeing
+43,7.7,7,6,75,None,80.5,Excellent,Moderate wellbeing
+44,7.8,7,6,75,None,80.5,Excellent,Moderate wellbeing
+45,7.7,7,6,75,None,80.5,Excellent,Moderate wellbeing
+46,7.8,7,6,75,None,80.5,Excellent,Moderate wellbeing
+47,7.7,7,6,75,None,80.5,Excellent,Moderate wellbeing
+48,7.8,7,6,75,None,80.5,Excellent,Moderate wellbeing
+49,7.7,7,6,75,None,80.5,Excellent,Moderate wellbeing
+50,7.7,7,6,75,Sleep Apnea,70.5,Good,Moderate wellbeing
+51,7.5,8,3,45,None,85.25,Excellent,Excellent wellbeing
+52,7.5,8,3,45,None,85.25,Excellent,Excellent wellbeing
+53,6.0,6,8,30,None,62.21,Average,High stress - needs attention
+54,7.6,7,6,75,None,80.5,Excellent,Moderate wellbeing
+55,6.0,6,8,30,None,62.21,Average,High stress - needs attention
+56,6.0,6,8,30,None,62.21,Average,High stress - needs attention
+57,7.7,7,6,75,None,80.5,Excellent,Moderate wellbeing
+58,6.0,6,8,30,None,62.21,Average,High stress - needs attention
+59,6.0,6,8,30,None,62.21,Average,High stress - needs attention
+60,7.7,7,6,75,None,80.5,Excellent,Moderate wellbeing
+61,6.0,6,8,30,None,62.21,Average,High stress - needs attention
+62,6.0,6,8,30,None,62.21,Average,High stress - needs attention
+63,6.2,6,8,30,None,63.07,Average,High stress - needs attention
+64,6.2,6,8,30,None,63.07,Average,High stress - needs attention
+65,6.2,6,8,30,None,63.07,Average,High stress - needs attention
+66,6.2,6,8,30,None,63.07,Average,High stress - needs attention
+67,7.2,8,6,50,None,80.5,Excellent,Moderate wellbeing
+68,6.0,6,8,30,Insomnia,52.21,Average,High stress - needs attention
+69,6.2,6,6,50,None,72.07,Good,Moderate wellbeing
+70,6.2,6,6,50,None,72.07,Good,Moderate wellbeing
+71,6.1,6,8,30,None,62.64,Average,High stress - needs attention
+72,6.1,6,8,30,None,62.64,Average,High stress - needs attention
+73,6.1,6,8,30,None,62.64,Average,High stress - needs attention
+74,6.1,6,8,30,None,62.64,Average,High stress - needs attention
+75,6.0,6,8,30,None,62.21,Average,High stress - needs attention
+76,6.0,6,8,30,None,62.21,Average,High stress - needs attention
+77,6.0,6,8,30,None,62.21,Average,High stress - needs attention
+78,6.0,6,8,30,None,62.21,Average,High stress - needs attention
+79,6.0,6,8,30,None,62.21,Average,High stress - needs attention
+80,6.0,6,8,30,None,62.21,Average,High stress - needs attention
+81,5.8,4,8,32,Sleep Apnea,46.86,Poor,Poor sleep and high stress
+82,5.8,4,8,32,Sleep Apnea,46.86,Poor,Poor sleep and high stress
+83,6.7,7,5,40,None,76.21,Good,Good wellbeing
+84,6.7,7,5,40,None,76.21,Good,Good wellbeing
+85,7.5,8,5,60,None,85.0,Excellent,Good wellbeing
+86,7.2,8,4,60,None,87.0,Excellent,Good wellbeing
+87,7.2,8,4,60,None,87.0,Excellent,Good wellbeing
+88,7.2,8,4,60,None,87.0,Excellent,Good wellbeing
+89,7.3,8,4,60,None,87.0,Excellent,Good wellbeing
+90,7.3,8,4,60,None,87.0,Excellent,Good wellbeing
+91,7.3,8,4,60,None,87.0,Excellent,Good wellbeing
+92,7.3,8,4,60,None,87.0,Excellent,Good wellbeing
+93,7.5,8,5,60,None,85.0,Excellent,Good wellbeing
+94,7.4,7,5,60,Sleep Apnea,72.5,Good,Good wellbeing
+95,7.2,8,4,60,Insomnia,77.0,Good,Good wellbeing
+96,7.1,8,4,60,None,87.0,Excellent,Good wellbeing
+97,7.2,8,4,60,None,87.0,Excellent,Good wellbeing
+98,7.1,8,4,60,None,87.0,Excellent,Good wellbeing
+99,7.1,8,4,60,None,87.0,Excellent,Good wellbeing
+100,7.1,8,4,60,None,87.0,Excellent,Good wellbeing
+101,7.2,8,4,60,None,87.0,Excellent,Good wellbeing
+102,7.2,8,4,60,None,87.0,Excellent,Good wellbeing
+103,7.2,8,4,60,None,87.0,Excellent,Good wellbeing
+104,6.6,5,7,35,Sleep Apnea,55.54,Average,High stress - needs attention
+105,7.2,8,4,60,Sleep Apnea,77.0,Good,Good wellbeing
+106,6.6,5,7,35,Insomnia,55.54,Average,High stress - needs attention
+107,6.1,6,6,42,None,69.64,Good,Moderate wellbeing
+108,7.8,8,4,70,None,87.0,Excellent,Good wellbeing
+109,7.8,8,4,70,None,87.0,Excellent,Good wellbeing
+110,7.4,8,5,60,None,85.0,Excellent,Good wellbeing
+111,7.2,8,4,60,None,87.0,Excellent,Good wellbeing
+112,7.4,8,5,60,None,85.0,Excellent,Good wellbeing
+113,7.2,8,4,60,None,87.0,Excellent,Good wellbeing
+114,7.4,8,5,60,None,85.0,Excellent,Good wellbeing
+115,7.2,8,4,60,None,87.0,Excellent,Good wellbeing
+116,7.2,8,4,60,None,87.0,Excellent,Good wellbeing
+117,7.2,8,4,60,None,87.0,Excellent,Good wellbeing
+118,7.2,8,4,60,None,87.0,Excellent,Good wellbeing
+119,7.2,8,4,60,None,87.0,Excellent,Good wellbeing
+120,7.2,8,4,60,None,87.0,Excellent,Good wellbeing
+121,7.2,8,4,60,None,87.0,Excellent,Good wellbeing
+122,7.2,8,4,60,None,87.0,Excellent,Good wellbeing
+123,7.2,8,4,60,None,87.0,Excellent,Good wellbeing
+124,7.2,8,4,60,None,87.0,Excellent,Good wellbeing
+125,7.2,8,4,60,None,87.0,Excellent,Good wellbeing
+126,7.5,8,4,60,None,87.0,Excellent,Good wellbeing
+127,7.3,8,5,60,None,85.0,Excellent,Good wellbeing
+128,7.1,8,4,60,None,87.0,Excellent,Good wellbeing
+129,7.3,8,5,60,None,85.0,Excellent,Good wellbeing
+130,7.3,8,5,60,None,85.0,Excellent,Good wellbeing
+131,7.1,8,4,60,None,87.0,Excellent,Good wellbeing
+132,7.3,8,5,60,None,85.0,Excellent,Good wellbeing
+133,7.3,8,5,60,None,85.0,Excellent,Good wellbeing
+134,7.1,8,4,60,None,87.0,Excellent,Good wellbeing
+135,7.3,8,5,60,None,85.0,Excellent,Good wellbeing
+136,7.3,8,5,60,None,85.0,Excellent,Good wellbeing
+137,7.1,8,4,60,None,87.0,Excellent,Good wellbeing
+138,7.1,8,5,60,None,85.0,Excellent,Good wellbeing
+139,7.1,8,4,60,None,87.0,Excellent,Good wellbeing
+140,7.1,8,5,60,None,85.0,Excellent,Good wellbeing
+141,7.1,8,4,60,None,87.0,Excellent,Good wellbeing
+142,7.1,8,5,60,None,85.0,Excellent,Good wellbeing
+143,7.1,8,4,60,None,87.0,Excellent,Good wellbeing
+144,7.1,8,4,60,None,87.0,Excellent,Good wellbeing
+145,7.1,8,5,60,Sleep Apnea,75.0,Good,Good wellbeing
+146,7.4,7,5,60,Sleep Apnea,72.5,Good,Good wellbeing
+147,7.2,8,5,60,Insomnia,75.0,Good,Good wellbeing
+148,6.5,5,7,40,Insomnia,56.36,Average,High stress - needs attention
+149,6.9,7,6,50,None,77.57,Good,Moderate wellbeing
+150,8.0,9,3,80,None,91.5,Excellent,Excellent wellbeing
+151,8.0,9,3,80,None,91.5,Excellent,Excellent wellbeing
+152,7.2,8,5,60,None,85.0,Excellent,Good wellbeing
+153,7.2,8,5,60,None,85.0,Excellent,Good wellbeing
+154,7.2,8,5,60,None,85.0,Excellent,Good wellbeing
+155,7.2,8,5,60,None,85.0,Excellent,Good wellbeing
+156,7.2,8,5,60,None,85.0,Excellent,Good wellbeing
+157,7.2,8,5,60,None,85.0,Excellent,Good wellbeing
+158,7.2,8,5,60,None,85.0,Excellent,Good wellbeing
+159,7.2,8,5,60,None,85.0,Excellent,Good wellbeing
+160,7.2,8,5,60,None,85.0,Excellent,Good wellbeing
+161,7.2,8,5,60,None,85.0,Excellent,Good wellbeing
+162,7.2,8,6,55,None,81.75,Excellent,Moderate wellbeing
+163,7.2,8,6,55,None,81.75,Excellent,Moderate wellbeing
+164,7.9,8,5,90,None,85.0,Excellent,Good wellbeing
+165,7.9,8,5,90,None,85.0,Excellent,Good wellbeing
+166,7.6,8,5,90,Insomnia,75.0,Good,Good wellbeing
+167,7.3,8,6,70,None,83.0,Excellent,Moderate wellbeing
+168,7.1,7,6,55,None,79.25,Good,Moderate wellbeing
+169,7.1,7,6,55,None,79.25,Good,Moderate wellbeing
+170,7.7,8,5,90,None,85.0,Excellent,Good wellbeing
+171,7.7,8,5,90,None,85.0,Excellent,Good wellbeing
+172,7.7,8,5,90,None,85.0,Excellent,Good wellbeing
+173,7.7,8,5,90,None,85.0,Excellent,Good wellbeing
+174,7.7,8,5,90,None,85.0,Excellent,Good wellbeing
+175,7.6,8,5,90,None,85.0,Excellent,Good wellbeing
+176,7.6,8,5,90,None,85.0,Excellent,Good wellbeing
+177,7.6,8,5,90,None,85.0,Excellent,Good wellbeing
+178,6.5,6,7,45,Insomnia,60.11,Average,High stress - needs attention
+179,7.8,8,5,90,None,85.0,Excellent,Good wellbeing
+180,7.8,8,5,90,None,85.0,Excellent,Good wellbeing
+181,7.8,8,5,90,None,85.0,Excellent,Good wellbeing
+182,7.8,8,5,90,None,85.0,Excellent,Good wellbeing
+183,7.8,8,5,90,None,85.0,Excellent,Good wellbeing
+184,7.8,8,5,90,None,85.0,Excellent,Good wellbeing
+185,6.8,6,7,45,Sleep Apnea,61.39,Average,High stress - needs attention
+186,6.8,6,7,45,Sleep Apnea,61.39,Average,High stress - needs attention
+187,6.7,7,4,45,Insomnia,69.46,Good,Good wellbeing
+188,6.3,6,7,45,Insomnia,59.25,Average,High stress - needs attention
+189,6.7,7,4,45,Insomnia,69.46,Good,Good wellbeing
+190,6.5,6,7,45,Insomnia,60.11,Average,High stress - needs attention
+191,6.7,7,4,45,Insomnia,69.46,Good,Good wellbeing
+192,6.4,6,7,45,Insomnia,59.68,Average,High stress - needs attention
+193,6.5,6,7,45,Insomnia,60.11,Average,High stress - needs attention
+194,6.5,6,7,45,Insomnia,60.11,Average,High stress - needs attention
+195,6.5,6,7,45,Insomnia,60.11,Average,High stress - needs attention
+196,6.5,6,7,45,Insomnia,60.11,Average,High stress - needs attention
+197,6.5,6,7,45,Insomnia,60.11,Average,High stress - needs attention
+198,6.5,6,7,45,Insomnia,60.11,Average,High stress - needs attention
+199,6.5,6,7,45,Insomnia,60.11,Average,High stress - needs attention
+200,6.5,6,7,45,Insomnia,60.11,Average,High stress - needs attention
+201,6.5,6,7,45,Insomnia,60.11,Average,High stress - needs attention
+202,7.8,8,5,90,Insomnia,75.0,Good,Good wellbeing
+203,7.8,8,5,90,Insomnia,75.0,Good,Good wellbeing
+204,6.9,6,7,47,None,72.32,Good,High stress - needs attention
+205,7.6,8,4,75,None,87.0,Excellent,Good wellbeing
+206,7.7,8,5,90,None,85.0,Excellent,Good wellbeing
+207,7.7,8,5,90,None,85.0,Excellent,Good wellbeing
+208,7.7,8,5,90,None,85.0,Excellent,Good wellbeing
+209,7.7,8,5,90,None,85.0,Excellent,Good wellbeing
+210,7.8,8,5,90,None,85.0,Excellent,Good wellbeing
+211,7.7,8,5,90,None,85.0,Excellent,Good wellbeing
+212,7.8,8,5,90,None,85.0,Excellent,Good wellbeing
+213,7.8,8,5,90,None,85.0,Excellent,Good wellbeing
+214,7.8,8,5,90,None,85.0,Excellent,Good wellbeing
+215,7.8,8,5,90,None,85.0,Excellent,Good wellbeing
+216,7.8,8,5,90,None,85.0,Excellent,Good wellbeing
+217,7.8,8,5,90,None,85.0,Excellent,Good wellbeing
+218,7.8,8,5,90,None,85.0,Excellent,Good wellbeing
+219,7.8,8,5,90,Sleep Apnea,75.0,Good,Good wellbeing
+220,6.5,6,7,45,Sleep Apnea,60.11,Average,High stress - needs attention
+221,6.6,7,4,45,Insomnia,69.04,Good,Good wellbeing
+222,6.4,6,7,45,Insomnia,59.68,Average,High stress - needs attention
+223,6.3,6,7,45,Insomnia,59.25,Average,High stress - needs attention
+224,6.4,6,7,45,Insomnia,59.68,Average,High stress - needs attention
+225,6.6,7,4,45,Insomnia,69.04,Good,Good wellbeing
+226,6.3,6,7,45,Insomnia,59.25,Average,High stress - needs attention
+227,6.6,7,4,45,Insomnia,69.04,Good,Good wellbeing
+228,6.3,6,7,45,Insomnia,59.25,Average,High stress - needs attention
+229,6.6,7,4,45,Insomnia,69.04,Good,Good wellbeing
+230,6.3,6,7,45,Insomnia,59.25,Average,High stress - needs attention
+231,6.6,7,4,45,Insomnia,69.04,Good,Good wellbeing
+232,6.3,6,7,45,Insomnia,59.25,Average,High stress - needs attention
+233,6.6,7,4,45,Insomnia,69.04,Good,Good wellbeing
+234,6.3,6,7,45,Insomnia,59.25,Average,High stress - needs attention
+235,6.6,7,4,45,Insomnia,69.04,Good,Good wellbeing
+236,6.3,6,7,45,Insomnia,59.25,Average,High stress - needs attention
+237,6.4,6,7,45,Insomnia,59.68,Average,High stress - needs attention
+238,6.5,7,4,45,Insomnia,68.61,Good,Good wellbeing
+239,6.3,6,7,45,Insomnia,59.25,Average,High stress - needs attention
+240,6.4,6,7,45,Insomnia,59.68,Average,High stress - needs attention
+241,6.5,7,4,45,Insomnia,68.61,Good,Good wellbeing
+242,6.3,6,7,45,Insomnia,59.25,Average,High stress - needs attention
+243,6.4,6,7,45,Insomnia,59.68,Average,High stress - needs attention
+244,6.5,7,4,45,Insomnia,68.61,Good,Good wellbeing
+245,6.3,6,7,45,Insomnia,59.25,Average,High stress - needs attention
+246,6.5,7,4,45,Insomnia,68.61,Good,Good wellbeing
+247,6.3,6,7,45,Insomnia,59.25,Average,High stress - needs attention
+248,6.8,7,7,45,Insomnia,63.89,Average,High stress - needs attention
+249,6.4,6,7,45,None,69.68,Good,High stress - needs attention
+250,6.5,6,7,45,None,70.11,Good,High stress - needs attention
+251,6.8,7,6,30,Insomnia,62.14,Average,Sleep improvement needed
+252,6.8,7,6,30,Insomnia,62.14,Average,Sleep improvement needed
+253,6.5,7,4,45,Insomnia,68.61,Good,Good wellbeing
+254,6.5,7,4,45,Insomnia,68.61,Good,Good wellbeing
+255,6.5,7,4,45,Insomnia,68.61,Good,Good wellbeing
+256,6.5,7,4,45,Insomnia,68.61,Good,Good wellbeing
+257,6.6,7,4,45,Insomnia,69.04,Good,Good wellbeing
+258,6.6,7,4,45,Insomnia,69.04,Good,Good wellbeing
+259,6.6,7,4,45,Insomnia,69.04,Good,Good wellbeing
+260,6.6,7,4,45,Insomnia,69.04,Good,Good wellbeing
+261,6.6,7,4,45,Insomnia,69.04,Good,Good wellbeing
+262,6.6,7,4,45,None,79.04,Good,Good wellbeing
+263,6.6,7,4,45,None,79.04,Good,Good wellbeing
+264,6.9,7,5,55,None,80.82,Excellent,Good wellbeing
+265,7.3,7,5,65,Insomnia,72.5,Good,Good wellbeing
+266,5.9,6,8,90,Sleep Apnea,59.29,Average,High stress - needs attention
+267,7.3,7,5,65,Insomnia,72.5,Good,Good wellbeing
+268,6.2,6,8,90,None,70.57,Good,High stress - needs attention
+269,6.0,6,8,90,Sleep Apnea,59.71,Average,High stress - needs attention
+270,6.1,6,8,90,Sleep Apnea,60.14,Average,High stress - needs attention
+271,6.1,6,8,90,Sleep Apnea,60.14,Average,High stress - needs attention
+272,6.1,6,8,90,Sleep Apnea,60.14,Average,High stress - needs attention
+273,6.1,6,8,90,Sleep Apnea,60.14,Average,High stress - needs attention
+274,6.2,6,8,90,Sleep Apnea,60.57,Average,High stress - needs attention
+275,6.2,6,8,90,Sleep Apnea,60.57,Average,High stress - needs attention
+276,6.2,6,8,90,Sleep Apnea,60.57,Average,High stress - needs attention
+277,8.1,9,3,85,Sleep Apnea,81.5,Excellent,Excellent wellbeing
+278,8.1,9,3,85,Sleep Apnea,81.5,Excellent,Excellent wellbeing
+279,6.1,6,8,90,Insomnia,60.14,Average,High stress - needs attention
+280,8.3,9,3,30,None,84.0,Excellent,Excellent wellbeing
+281,6.0,6,8,90,None,69.71,Good,High stress - needs attention
+282,6.1,6,8,90,Sleep Apnea,60.14,Average,High stress - needs attention
+283,6.0,6,8,90,Sleep Apnea,59.71,Average,High stress - needs attention
+284,6.0,6,8,90,Sleep Apnea,59.71,Average,High stress - needs attention
+285,6.0,6,8,90,Sleep Apnea,59.71,Average,High stress - needs attention
+286,6.0,6,8,90,Sleep Apnea,59.71,Average,High stress - needs attention
+287,6.0,6,8,90,Sleep Apnea,59.71,Average,High stress - needs attention
+288,6.0,6,8,90,Sleep Apnea,59.71,Average,High stress - needs attention
+289,6.0,6,8,90,Sleep Apnea,59.71,Average,High stress - needs attention
+290,6.1,6,8,90,Sleep Apnea,60.14,Average,High stress - needs attention
+291,6.0,6,8,90,Sleep Apnea,59.71,Average,High stress - needs attention
+292,6.1,6,8,90,Sleep Apnea,60.14,Average,High stress - needs attention
+293,6.1,6,8,90,Sleep Apnea,60.14,Average,High stress - needs attention
+294,6.0,6,8,90,Sleep Apnea,59.71,Average,High stress - needs attention
+295,6.1,6,8,90,Sleep Apnea,60.14,Average,High stress - needs attention
+296,6.0,6,8,90,Sleep Apnea,59.71,Average,High stress - needs attention
+297,6.1,6,8,90,Sleep Apnea,60.14,Average,High stress - needs attention
+298,6.1,6,8,90,Sleep Apnea,60.14,Average,High stress - needs attention
+299,8.5,9,3,30,None,84.0,Excellent,Excellent wellbeing
+300,8.5,9,3,30,None,84.0,Excellent,Excellent wellbeing
+301,8.5,9,3,30,None,84.0,Excellent,Excellent wellbeing
+302,8.5,9,3,30,None,84.0,Excellent,Excellent wellbeing
+303,7.1,7,6,55,None,79.25,Good,Moderate wellbeing
+304,6.0,6,8,90,Sleep Apnea,59.71,Average,High stress - needs attention
+305,6.1,6,8,90,Sleep Apnea,60.14,Average,High stress - needs attention
+306,6.1,6,8,90,Sleep Apnea,60.14,Average,High stress - needs attention
+307,6.5,7,7,45,Insomnia,62.61,Average,High stress - needs attention
+308,6.5,7,7,45,Insomnia,62.61,Average,High stress - needs attention
+309,6.6,7,7,45,Insomnia,63.04,Average,High stress - needs attention
+310,6.6,7,7,45,Insomnia,63.04,Average,High stress - needs attention
+311,6.6,7,7,45,Insomnia,63.04,Average,High stress - needs attention
+312,6.6,7,7,45,Insomnia,63.04,Average,High stress - needs attention
+313,8.4,9,3,30,None,84.0,Excellent,Excellent wellbeing
+314,8.4,9,3,30,None,84.0,Excellent,Excellent wellbeing
+315,8.4,9,3,30,None,84.0,Excellent,Excellent wellbeing
+316,8.3,9,3,30,Insomnia,74.0,Good,Good wellbeing
+317,8.5,9,3,30,None,84.0,Excellent,Excellent wellbeing
+318,8.5,9,3,30,None,84.0,Excellent,Excellent wellbeing
+319,8.4,9,3,30,None,84.0,Excellent,Excellent wellbeing
+320,8.4,9,3,30,None,84.0,Excellent,Excellent wellbeing
+321,8.5,9,3,30,None,84.0,Excellent,Excellent wellbeing
+322,8.4,9,3,30,None,84.0,Excellent,Excellent wellbeing
+323,8.4,9,3,30,None,84.0,Excellent,Excellent wellbeing
+324,8.5,9,3,30,None,84.0,Excellent,Excellent wellbeing
+325,8.3,9,3,30,None,84.0,Excellent,Excellent wellbeing
+326,8.5,9,3,30,None,84.0,Excellent,Excellent wellbeing
+327,8.3,9,3,30,None,84.0,Excellent,Excellent wellbeing
+328,8.5,9,3,30,None,84.0,Excellent,Excellent wellbeing
+329,8.3,9,3,30,None,84.0,Excellent,Excellent wellbeing
+330,8.5,9,3,30,None,84.0,Excellent,Excellent wellbeing
+331,8.5,9,3,30,None,84.0,Excellent,Excellent wellbeing
+332,8.4,9,3,30,None,84.0,Excellent,Excellent wellbeing
+333,8.4,9,3,30,None,84.0,Excellent,Excellent wellbeing
+334,8.4,9,3,30,None,84.0,Excellent,Excellent wellbeing
+335,8.4,9,3,30,None,84.0,Excellent,Excellent wellbeing
+336,8.4,9,3,30,None,84.0,Excellent,Excellent wellbeing
+337,8.4,9,3,30,None,84.0,Excellent,Excellent wellbeing
+338,8.4,9,3,30,None,84.0,Excellent,Excellent wellbeing
+339,8.5,9,3,30,None,84.0,Excellent,Excellent wellbeing
+340,8.1,9,4,75,Sleep Apnea,79.5,Good,Good wellbeing
+341,8.1,9,4,75,Sleep Apnea,79.5,Good,Good wellbeing
+342,8.2,9,3,90,None,91.5,Excellent,Excellent wellbeing
+343,8.2,9,3,90,None,91.5,Excellent,Excellent wellbeing
+344,8.1,9,3,75,None,91.5,Excellent,Excellent wellbeing
+345,8.2,9,3,75,Sleep Apnea,81.5,Excellent,Excellent wellbeing
+346,8.2,9,3,75,Sleep Apnea,81.5,Excellent,Excellent wellbeing
+347,8.2,9,3,75,Sleep Apnea,81.5,Excellent,Excellent wellbeing
+348,8.2,9,3,75,Sleep Apnea,81.5,Excellent,Excellent wellbeing
+349,8.2,9,3,75,Sleep Apnea,81.5,Excellent,Excellent wellbeing
+350,8.1,9,3,75,Sleep Apnea,81.5,Excellent,Excellent wellbeing
+351,8.1,9,3,75,Sleep Apnea,81.5,Excellent,Excellent wellbeing
+352,8.1,9,3,75,Sleep Apnea,81.5,Excellent,Excellent wellbeing
+353,8.0,9,3,75,Sleep Apnea,81.5,Excellent,Excellent wellbeing
+354,8.0,9,3,75,Sleep Apnea,81.5,Excellent,Excellent wellbeing
+355,8.0,9,3,75,Sleep Apnea,81.5,Excellent,Excellent wellbeing
+356,8.0,9,3,75,Sleep Apnea,81.5,Excellent,Excellent wellbeing
+357,8.0,9,3,75,Sleep Apnea,81.5,Excellent,Excellent wellbeing
+358,8.0,9,3,75,Sleep Apnea,81.5,Excellent,Excellent wellbeing
+359,8.0,9,3,75,None,91.5,Excellent,Excellent wellbeing
+360,8.1,9,3,75,None,91.5,Excellent,Excellent wellbeing
+361,8.2,9,3,75,Sleep Apnea,81.5,Excellent,Excellent wellbeing
+362,8.2,9,3,75,Sleep Apnea,81.5,Excellent,Excellent wellbeing
+363,8.2,9,3,75,Sleep Apnea,81.5,Excellent,Excellent wellbeing
+364,8.2,9,3,75,Sleep Apnea,81.5,Excellent,Excellent wellbeing
+365,8.0,9,3,75,Sleep Apnea,81.5,Excellent,Excellent wellbeing
+366,8.0,9,3,75,Sleep Apnea,81.5,Excellent,Excellent wellbeing
+367,8.1,9,3,75,Sleep Apnea,81.5,Excellent,Excellent wellbeing
+368,8.0,9,3,75,Sleep Apnea,81.5,Excellent,Excellent wellbeing
+369,8.1,9,3,75,Sleep Apnea,81.5,Excellent,Excellent wellbeing
+370,8.1,9,3,75,Sleep Apnea,81.5,Excellent,Excellent wellbeing
+371,8.0,9,3,75,Sleep Apnea,81.5,Excellent,Excellent wellbeing
+372,8.1,9,3,75,Sleep Apnea,81.5,Excellent,Excellent wellbeing
+373,8.1,9,3,75,Sleep Apnea,81.5,Excellent,Excellent wellbeing
+374,8.1,9,3,75,Sleep Apnea,81.5,Excellent,Excellent wellbeing
