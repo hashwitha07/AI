@@ -1,0 +1,7 @@
+Expected Category,Current AQI,Actual Category,Predicted AQI,Test Result
+Good,25,Good,59.0,PASS
+Satisfactory,75,Satisfactory,99.0,PASS
+Moderately Polluted,150,Moderately Polluted,159.0,PASS
+Poor,250,Poor,239.0,PASS
+Very Poor,362,Very Poor,328.6,PASS
+Severe,440,Severe,391.0,PASS
