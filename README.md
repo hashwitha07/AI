@@ -1,0 +1,2 @@
+# AI
+Aritificial Intelligence Assignments
